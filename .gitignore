@@ -1,0 +1,14 @@
+env
+saved_model
+replay_buffer
+dataset
+indian_stories_pdfs
+feedback.db
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+*.pyw
+*.pyz
+extracted_texts
+eval_plots
